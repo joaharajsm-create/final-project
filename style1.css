@@ -1,0 +1,36 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background: pink;
+    font-family: "baloo tamma 2", cursive;
+}
+.m-heading{
+    font-family: "Roboto Slab", serif;
+}
+.text-white{
+    color: white;
+}
+.main-container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: centre;
+    background-image: url(bloop.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+}
+.main_row{
+    display: flex;
+    justify-content: centre;
+    align-items: centre;
+
+}
+.main_row h1{
+    font-size: 5rem;
+}
+.main_row img{
+    width: auto;
+    height: 100vh;
+}
